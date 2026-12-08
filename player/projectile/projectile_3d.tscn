@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://bkas55sx1j2ph"]
+
+[ext_resource type="PackedScene" uid="uid://5l0bgsj0u3f6" path="res://player/projectile/projectile_model.glb" id="1_ndq6i"]
+[ext_resource type="Shader" uid="uid://b4wc5wsyakc0a" path="res://player/projectile/projectile.gdshader" id="2_chfaf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_htc8w"]
+render_priority = 0
+shader = ExtResource("2_chfaf")
+shader_parameter/tail_color = Color(0.50390625, 0.45294797, 0, 1)
+shader_parameter/head_color = Color(0.18164063, 0.17364122, 0, 1)
+
+[node name="Projectile3D" instance=ExtResource("1_ndq6i")]
+
+[node name="Projectile" parent="." index="0"]
+transform = Transform3D(-7.503555e-15, -1.8358786e-08, 0.48, -0.47999987, 1.5020373e-07, 0, -1.7166136e-07, -0.42000005, -2.0981467e-08, 0, 0, 0)
+material_override = SubResource("ShaderMaterial_htc8w")

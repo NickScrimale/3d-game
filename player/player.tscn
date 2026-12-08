@@ -20,6 +20,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5018219, 0)
 [node name="gun_model" parent="Camera3D" instance=ExtResource("1_oul6g")]
 transform = Transform3D(-0.42319697, 0, 0.058858916, 0, 0.42727047, 0, -0.058858916, 0, -0.42319697, 0.39576328, -0.11447239, -0.45652002)
 
+[node name="Marker3D" type="Marker3D" parent="Camera3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4222108, -0.10319948, -0.6991056)
+
 [node name="Reticle" type="TextureRect" parent="."]
 anchors_preset = 8
 anchor_left = 0.5
@@ -34,3 +38,8 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("3_g1dw6")
 expand_mode = 1
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.33
+one_shot = true
